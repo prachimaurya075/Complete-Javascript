@@ -1,0 +1,40 @@
+body{
+  background:rgb(143, 138, 138);
+}
+
+input{
+  font-size: 25px;
+  color: white;
+}
+p{
+  color: brown;
+  font-size: 19px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.submit{
+  color: white;
+  background: red;
+  border: none;
+  padding: 10px;
+  width:15%;
+  border-radius: 12px;
+
+}
+.submit :hover{
+  background: peru;
+}
+.file{
+  width: 50%;
+}
+
+form{
+  padding: 100px;
+  margin: 24px;
+ 
+}
+h2{
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: white;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+
+  
+   <!-- confirmation box -->
+
+<!-- a confirmation dialog box is mostly used to take users permission on any option it display a dialog box with two buttons okk and cancel. -->
+<script type="text/javascript">
+  function myfun(){
+var userconfirmation =confirm("Do you want to visit website");
+
+if(userconfirmation ==true){
+  window.open("https://www.google.com/");
+  return true;
+}else{
+  document.write("user dosnt want to visit the page");
+  return false;
+}
+}
+
+
+</script>
+<input type="button" name="" onclick="myfun()" value=" Click Me!">
+
+</body>
+</html>
+
+
+

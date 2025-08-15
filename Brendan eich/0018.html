@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p id ="pra"></p>
+  <p class="welcome">
+    Maurya2
+  </p>
+  <p class="welcome">
+    Maurya3
+  </p>'<p class="welcome">
+    Maurya4
+  </p>
+  <ul>
+    <li>Like</li>
+    <li> Share</li>
+    <li>Subscribe</li>
+    <li>Join</li>
+  </ul>
+  <!-- access children of a body -->
+  <script type="text/javascript">
+    var  child = document.body.children;
+    console.log(child);
+    //aad a new child in a body
+
+    var para= document.createElement("p");
+    var textNode=document.createTextNode("This is a new Paragraph.")
+    para.appendChild(textNode);
+    console.log(para);
+  document.body.appendChild(para)
+
+
+  //access the first and last child
+
+  var list= document.querySelector("ul")
+  console.log(list)
+
+  console.log(list.firstChild);
+  console.log(list.lastChild);
+
+  var firstsiblings =  pra.nextElementSibling.nextElementSibling;
+  console.log(firstsiblings);
+  console.log(list.parentNode);
+  </script>
+</body>
+</html>

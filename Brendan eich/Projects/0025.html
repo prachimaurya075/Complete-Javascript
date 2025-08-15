@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Time</title>
+</head>
+<body>
+  <button onclick="clearInterval(clock)" >Try it</button><br>
+  <p id="ShowClock"></p>
+  <script type="text/javascript">
+    var clock =setInterval(clocktime,1000)
+    function clocktime(){
+
+    
+ var  d = new Date();
+ var Pra =d.toLocaleTimeString();
+ document.getElementById("ShowClock")
+ .innerHTML= Pra;
+ 
+    }
+  </script>
+</body>
+</html>

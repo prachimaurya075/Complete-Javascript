@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p id="pra">
+   Prachi
+  </p>
+  <p class="welcome">
+    Maurya1
+  </p>
+  <p class="welcome">
+    Maurya2
+  </p>
+  <p class="welcome">
+    Maurya3
+  </p>'<p class="welcome">
+    Maurya4
+  </p>'
+  <!-- how to access the element by id -->
+
+  <script type="text/javascript">
+    var a =document.getElementById("pra").innerHTML;
+    document.write(a);
+
+  </script>
+  <!-- how to access the element by class -->
+  <script type="text/javascript">
+    var b =document.getElementsByClassName("welcome")[3].innerHTML;
+    document.write(b);
+
+  </script>
+
+  <!-- how to access elements by TagName -->
+  <script type="text/javascript">
+    var c =document.getElementsByTagName("p");
+
+    document.write(c);
+    document.write(c);
+
+
+  </script>
+  <!-- hoe to access  the first elements  -->
+  <script type="text/javascript">
+    var p =document.querySelector('p').innerHTML;
+    document.write(p);
+
+  </script>
+</body>
+</html>
